@@ -33,6 +33,7 @@ Cyber Security Engineer & Researcher | Threat Intelligence | OSINT | Technical W
 ## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [15 Things You Could See Happening in 2027.](https://abhayparashar31.medium.com/15-things-you-could-see-happening-in-2027-1431093cf045?source=rss-76f234261155------2)
 - [16 Python Libraries That Make Your Code Actually Good](https://medium.com/pythoneers/11-python-libraries-that-make-your-code-actually-good-589170d6d464?source=rss-76f234261155------2)
 - [I Let One AI Platform Build My Entire Brand — Here’s What Happened](https://medium.com/pythoneers/i-let-one-ai-platform-build-my-entire-brand-heres-what-happened-0d658db8cb57?source=rss-76f234261155------2)
 - [Vmake Labs: The All-in-One AI Studio for Creating Viral Social Content](https://medium.com/pythoneers/vmake-labs-the-all-in-one-ai-studio-for-creating-viral-social-content-7e714858a17b?source=rss-76f234261155------2)
@@ -42,7 +43,6 @@ Cyber Security Engineer & Researcher | Threat Intelligence | OSINT | Technical W
 - [What Information Can You Extract From Just a Picture](https://medium.com/cybersharks/what-information-can-you-extract-from-just-a-picture-9fa10f4a29f5?source=rss-76f234261155------2)
 - [Dev Diaries](https://medium.com/cybersharks/dev-diaries-44ceeeb68145?source=rss-76f234261155------2)
 - [Missing Person](https://medium.com/cybersharks/missing-person-e81156c64e4a?source=rss-76f234261155------2)
-- [Have a Break](https://medium.com/cybersharks/have-a-break-10ea7298899e?source=rss-76f234261155------2)
 <!-- BLOG-POST-LIST:END -->
 
 ↳ [more articles...](https://medium.com/@abhayparashar31)
